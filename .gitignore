@@ -1,0 +1,22 @@
+# Virtual Environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment Variables
+.env
+
+# Logs
+*.log
+
+# History
+history/assessments.json
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
